@@ -7,6 +7,7 @@
 
 ## 1. Project Structure
 
+```
 Project root directory:
 ├─ src/
 │  └─ main.py
@@ -27,7 +28,7 @@ Project root directory:
 │
 ├─ requirements.txt
 └─ .venv/   (local python virtual environment)
-
+```
 
 ## 2. How to Run
 
